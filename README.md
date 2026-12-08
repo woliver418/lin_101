@@ -5,7 +5,7 @@ This repository contains all course materials for **LIN 101**.
 The only materials **not** included in this repository are the course videos, which are hosted on YouTube.
 
 🎥 **Course Video Playlist:**  
-https://www.youtube.com/playlist?list=PLHePk9wV0z2M
+https://www.youtube.com/playlist?list=PLJr0GhiEpwRw
 
 The table below shows which videos correspond to each Brightspace module.
 
