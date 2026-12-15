@@ -52,3 +52,28 @@ The table below shows which videos correspond to each Brightspace module.
 | **Module 34: More on Maxims & Implicature** | — |
 | **Module 35: Speech Acts** | — |
 | **Module 36: Sign Languages** | 🎥 Differences between Spoken and Signed Languages<br>🎥 More about Sign Language<br>🎥 Trends in Sign Language Research |
+
+## Grammar Golf: Brightspace Links
+
+The following are direct links to the Grammar Golf activities in Brightspace.
+
+### Morphology
+
+- **Grammar Golf Morphology 1/3:** https://grammargolf.tll.stonybrook.edu/brightspace/index.php?problem_id=6
+- **Grammar Golf Morphology 2/3:** https://grammargolf.tll.stonybrook.edu/brightspace/index.php?problem_id=7
+- **Grammar Golf Morphology 3/3:** https://grammargolf.tll.stonybrook.edu/brightspace/index.php?problem_id=8
+
+### Syntax
+
+- **Grammar Golf Syntax 1/8:** https://grammargolf.tll.stonybrook.edu/brightspace/index.php?problem_id=14
+- **Grammar Golf Syntax 2/8:** https://grammargolf.tll.stonybrook.edu/brightspace/index.php?problem_id=15
+- **Grammar Golf Syntax 3/8:** https://grammargolf.tll.stonybrook.edu/brightspace/index.php?problem_id=16
+- **Grammar Golf Syntax 4/8:** https://grammargolf.tll.stonybrook.edu/brightspace/index.php?problem_id=17
+- **Grammar Golf Syntax 5/8:** https://grammargolf.tll.stonybrook.edu/brightspace/index.php?problem_id=18
+- **Grammar Golf Syntax 6/8:** https://grammargolf.tll.stonybrook.edu/brightspace/index.php?problem_id=19
+- **Grammar Golf Syntax 7/8:** https://grammargolf.tll.stonybrook.edu/brightspace/index.php?problem_id=20
+- **Grammar Golf Syntax 8/8:** https://grammargolf.tll.stonybrook.edu/brightspace/index.php?problem_id=21
+
+### Technical Support
+
+For technical support, please contact the [Stony Brook University Teaching and Learning Lab](https://it.stonybrook.edu/services/teaching-learning-lab).
