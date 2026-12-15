@@ -1,8 +1,12 @@
 # LIN 101 Course Materials
 
-This repository contains all course materials for **LIN 101**.
+The repository is organized into two main directories:
 
-The only materials **not** included in this repository are the course videos, which are hosted on YouTube.
+- `course_materials/` contains all course materials, including instructional resources and assessments.
+- `latex_files/` contains the corresponding LaTeX source files used to create the course materials.
+
+The only materials **not** included in this repository are the course videos, which are hosted on YouTube, and the Grammar Golf courses, which can be accessed through the links provided below.
+
 
 🎥 **Course Video Playlist:**  
 https://www.youtube.com/playlist?list=PLJr0GhiEpwRw
