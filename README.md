@@ -2,7 +2,8 @@
 
 The repository is organized into two main directories:
 
-- `course_materials/` contains all course materials, including instructional resources and assessments.
+- `course_materials/` contains all course materials, including slides, texts, practice problem sets, and problem sets.
+- `do_nows_assessments/` contains all recitation materials, including Do Nows and assessments.
 - `latex_files/` contains the corresponding LaTeX source files used to create the course materials.
 
 The only materials **not** included in this repository are the course videos, which are hosted on YouTube, and the Grammar Golf courses, which can be accessed through the links provided below.
